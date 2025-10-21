@@ -1,0 +1,15 @@
+C:\CSharp_projects\Leet_problems\Leet_problems\bin\Debug\net8.0\Leet_problems.exe
+C:\CSharp_projects\Leet_problems\Leet_problems\bin\Debug\net8.0\Leet_problems.deps.json
+C:\CSharp_projects\Leet_problems\Leet_problems\bin\Debug\net8.0\Leet_problems.runtimeconfig.json
+C:\CSharp_projects\Leet_problems\Leet_problems\bin\Debug\net8.0\Leet_problems.dll
+C:\CSharp_projects\Leet_problems\Leet_problems\bin\Debug\net8.0\Leet_problems.pdb
+C:\CSharp_projects\Leet_problems\Leet_problems\obj\Debug\net8.0\Leet_problems.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp_projects\Leet_problems\Leet_problems\obj\Debug\net8.0\Leet_problems.AssemblyInfoInputs.cache
+C:\CSharp_projects\Leet_problems\Leet_problems\obj\Debug\net8.0\Leet_problems.AssemblyInfo.cs
+C:\CSharp_projects\Leet_problems\Leet_problems\obj\Debug\net8.0\Leet_problems.csproj.CoreCompileInputs.cache
+C:\CSharp_projects\Leet_problems\Leet_problems\obj\Debug\net8.0\Leet_problems.sourcelink.json
+C:\CSharp_projects\Leet_problems\Leet_problems\obj\Debug\net8.0\Leet_problems.dll
+C:\CSharp_projects\Leet_problems\Leet_problems\obj\Debug\net8.0\refint\Leet_problems.dll
+C:\CSharp_projects\Leet_problems\Leet_problems\obj\Debug\net8.0\Leet_problems.pdb
+C:\CSharp_projects\Leet_problems\Leet_problems\obj\Debug\net8.0\Leet_problems.genruntimeconfig.cache
+C:\CSharp_projects\Leet_problems\Leet_problems\obj\Debug\net8.0\ref\Leet_problems.dll
